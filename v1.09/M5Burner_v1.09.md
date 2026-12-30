@@ -6,7 +6,7 @@
 - Version: `1.09`
 - 画像: `画像/F2A_Keyer_Link_cover_1280x720.png`(正方形が必要なら `F2A_Keyer_Link_icon_1024.png`)
 - ファイル: `F2A_Keyer_Link_v1.09.bin`(アドレス 0x0)
-- GitHub: https://github.com/ji1ore/F2A_Keyer_Link (リポジトリを作ってから入れる。それまでは空欄)
+- GitHub: https://github.com/ji1ore/F2A_Keyer_Link
 
 説明文:
 

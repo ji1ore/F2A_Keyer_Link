@@ -18,4 +18,6 @@ with the F2A Keyer Link board.
 
 ★ 専用基板が必要です。ATOM S3 Lite だけでは使えません。 / The F2A Keyer Link board is required.
 
+ライセンス / License: [v1.09/LICENSES.md](v1.09/LICENSES.md)（ファームウェア本体は独自ライセンス。All rights reserved）
+
 JI1ORE
